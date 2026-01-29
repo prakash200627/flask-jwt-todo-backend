@@ -1,0 +1,5 @@
+__pycache__/
+instance/
+.env
+todo.db
+migrations/__pycache__/
